@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>IT School VR 2.1</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/",
+      "rapier": "https://esm.sh/@dimforge/rapier3d-compat@0.21.0"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+
+  <section id="loading" class="glass-panel loading">
+    <div class="brand">IT SCHOOL <span>VR 2.1</span></div>
+    <div id="loadText">Запуск движка…</div>
+    <div class="progress"><div id="progressBar"></div></div>
+  </section>
+
+  <section id="hud" class="glass-panel hidden">
+    <div class="brand">IT SCHOOL <span>VR 2.1</span></div>
+    <div id="status">Загрузка модели…</div>
+    <div class="controls">
+      <b>ПК:</b> WASD — ходьба · мышь — обзор · Shift — бег · Space — прыжок · Esc — освободить мышь<br>
+      <b>VR:</b> левый стик — движение · правый стик — поворот
+    </div>
+    <div class="toolbar">
+      <button id="resetBtn">На старт</button>
+      <label><input id="postToggle" type="checkbox" checked> Post FX</label>
+      <label><input id="aoToggle" type="checkbox" checked> AO</label>
+      <label><input id="bloomToggle" type="checkbox" checked> Bloom</label>
+    </div>
+    <div id="warnings" class="warnings"></div>
+  </section>
+
+  <div id="hint" class="hint hidden">Кликни по сцене, чтобы захватить мышь</div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

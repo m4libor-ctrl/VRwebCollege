@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #101923; color: #eef5ff; font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif; }
+#view { display:block; width:100%; height:100%; outline:none; }
+.glass-panel { position:fixed; z-index:5; left:16px; top:16px; max-width:min(500px,calc(100vw - 32px)); padding:14px 16px; border:1px solid rgba(160,205,255,.22); border-radius:12px; background:rgba(7,16,28,.84); backdrop-filter:blur(12px); box-shadow:0 10px 40px rgba(0,0,0,.24); }
+.loading { width:min(390px,calc(100vw - 32px)); left:50%; top:50%; transform:translate(-50%,-50%); }
+.hidden { display:none !important; }
+.brand { font-size:13px; font-weight:850; letter-spacing:.13em; margin-bottom:8px; }
+.brand span { color:#4ab8ff; }
+#loadText,#status { font-size:13px; line-height:1.45; color:#cbd9e8; }
+.progress { height:5px; background:rgba(255,255,255,.12); border-radius:99px; overflow:hidden; margin-top:12px; }
+#progressBar { width:0%; height:100%; background:linear-gradient(90deg,#2389ff,#62e0ff); transition:width .2s; }
+.controls { font-size:12px; line-height:1.55; color:#b8c9da; margin-top:9px; }
+.controls b { color:#f1f7ff; }
+.toolbar { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; margin-top:12px; }
+button { border:0; border-radius:7px; background:#167fd6; color:white; font-weight:650; padding:8px 11px; cursor:pointer; }
+button:hover { background:#2499f4; }
+.toolbar label { display:inline-flex; gap:5px; align-items:center; font-size:11px; color:#d5e0ea; }
+.warnings { margin-top:8px; font-size:11px; line-height:1.4; color:#ffd18a; max-width:440px; }
+.hint { position:fixed; z-index:4; left:50%; bottom:22px; transform:translateX(-50%); padding:9px 13px; border-radius:8px; background:rgba(5,13,22,.75); color:#eaf4ff; font-size:12px; pointer-events:none; white-space:nowrap; }
+#VRButton { z-index:10 !important; bottom:16px !important; right:16px !important; left:auto !important; }
+@media(max-width:700px) { .glass-panel { left:8px; top:8px; padding:10px 12px; } .controls { max-width:280px; } }
